@@ -1,5 +1,5 @@
 # SVT-AV1-Tritium-FGS-Table-SRGB
-SVT-AV1-Tritium FGS Table SRGB ISO 400 through 6400 - 3840x2160p
+SVT-AV1-Tritium FGS Table SRGB **ISO 400** through **6400** - 3840x2160p
 
 avs2yuv_30.exe -depth 10 "input.avs" -o - | "J:\Tritium\SvtAv1EncApp.exe" -i stdin --crf 26 --preset 5 --scd 1 --hbd-mds 1 --profile high --fgs-table "J:\Tritium\Tables\3840x2160-SRGB-ISO6400.tbl" --enable-overlays 1 --enable-tf 0 --color-primaries 1 --enable-variance-boost 1 --transfer-characteristics 1 --matrix-coefficients 1 --input-depth 10 -b "D:\Video\output 10bit fgs table SRGB ISO6400.ivf"
 
